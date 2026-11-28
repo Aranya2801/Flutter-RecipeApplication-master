@@ -36,7 +36,7 @@ class WeekPlan extends Equatable {
 
   const WeekPlan.empty() : this();
 
-  /// key: "<day>:<slot name>", value: recipe id
+  /// Key is `day:slot`, e.g. `0:breakfast`; value is the recipe id.
   final Map<String, String> slots;
   final int householdSize;
 

@@ -1,5 +1,4 @@
 import 'package:bloc_test/bloc_test.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_recipe_app/data/datasources/user_store.dart';
 import 'package:flutter_recipe_app/data/models/meal_plan.dart';
 import 'package:flutter_recipe_app/data/repositories/recipe_repository.dart';
@@ -11,6 +10,7 @@ import 'package:flutter_recipe_app/presentation/blocs/recipe_detail_cubit.dart';
 import 'package:flutter_recipe_app/presentation/blocs/search_bloc.dart';
 import 'package:flutter_recipe_app/presentation/blocs/theme_cubit.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../helpers.dart';

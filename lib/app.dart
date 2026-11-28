@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'core/router/app_router.dart';
 import 'core/theme/app_theme.dart';
@@ -56,14 +56,20 @@ class _SaveurAppState extends State<SaveurApp> {
                 // Respect the system text size, within limits the layout
                 // was tested at.
                 final mq = MediaQuery.of(context);
-                return MediaQuery(
-                  data: mq.copyWith(
-                    textScaler: mq.textScaler.clamp(
-                      minScaleFactor: 0.85,
-                      maxScaleFactor: 1.3,
+                // Some packages (charts, image placeholders) still read the
+                // theme through package:flutter/material.dart; the bridge
+                // passes ours down to them until they migrate.
+                // ignore: deprecated_member_use
+                return MaterialUiCompatibilityBridge(
+                  child: MediaQuery(
+                    data: mq.copyWith(
+                      textScaler: mq.textScaler.clamp(
+                        minScaleFactor: 0.85,
+                        maxScaleFactor: 1.3,
+                      ),
                     ),
+                    child: child!,
                   ),
-                  child: child!,
                 );
               },
             ),

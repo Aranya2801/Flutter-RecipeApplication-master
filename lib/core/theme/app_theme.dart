@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppTheme {
   AppTheme._();
@@ -214,7 +214,7 @@ class AppTheme {
           if (states.contains(WidgetState.selected)) {
             return const IconThemeData(color: brandPrimary, size: 24);
           }
-          return IconThemeData(color: lightTextSecondary, size: 24);
+          return const IconThemeData(color: lightTextSecondary, size: 24);
         }),
         labelTextStyle: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {
@@ -330,7 +330,7 @@ class AppTheme {
           if (states.contains(WidgetState.selected)) {
             return const IconThemeData(color: brandPrimary, size: 24);
           }
-          return IconThemeData(color: darkTextSecondary, size: 24);
+          return const IconThemeData(color: darkTextSecondary, size: 24);
         }),
         labelTextStyle: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {

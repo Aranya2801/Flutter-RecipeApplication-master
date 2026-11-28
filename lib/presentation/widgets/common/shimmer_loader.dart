@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shimmer/shimmer.dart';
 
 class HomeShimmer extends StatelessWidget {
@@ -17,22 +17,22 @@ class HomeShimmer extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const SizedBox(height: 24),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 20),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   _ShimmerBox(width: 160, height: 16, radius: 8),
-                  const SizedBox(height: 12),
+                  SizedBox(height: 12),
                   _ShimmerBox(width: double.infinity, height: 36, radius: 10),
-                  const SizedBox(height: 8),
+                  SizedBox(height: 8),
                   _ShimmerBox(width: 200, height: 28, radius: 10),
                 ],
               ),
             ),
             const SizedBox(height: 28),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 20),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
               child: _ShimmerBox(width: 120, height: 18, radius: 8),
             ),
             const SizedBox(height: 14),
@@ -42,30 +42,30 @@ class HomeShimmer extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 padding: const EdgeInsets.symmetric(horizontal: 20),
                 itemCount: 6,
-                itemBuilder: (_, __) => Padding(
-                  padding: const EdgeInsets.only(right: 12),
+                itemBuilder: (_, __) => const Padding(
+                  padding: EdgeInsets.only(right: 12),
                   child: _ShimmerBox(width: 90, height: 108, radius: 18),
                 ),
               ),
             ),
             const SizedBox(height: 28),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 20),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
               child: _ShimmerBox(width: 140, height: 18, radius: 8),
             ),
             const SizedBox(height: 14),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 20),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
               child: _ShimmerBox(width: double.infinity, height: 280, radius: 24),
             ),
             const SizedBox(height: 28),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 20),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
               child: _ShimmerBox(width: 140, height: 18, radius: 8),
             ),
             const SizedBox(height: 14),
-            ...List.generate(3, (_) => Padding(
-              padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
+            ...List.generate(3, (_) => const Padding(
+              padding: EdgeInsets.fromLTRB(20, 0, 20, 14),
               child: _ShimmerBox(width: double.infinity, height: 120, radius: 20),
             )),
           ],

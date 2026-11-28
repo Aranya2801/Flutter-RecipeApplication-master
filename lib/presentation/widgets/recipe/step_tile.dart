@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/theme/app_theme.dart';
 import '../../../data/models/recipe_model.dart';
 
@@ -158,7 +159,7 @@ class StepTile extends StatelessWidget {
                                             ),
                                           ),
                                           const SizedBox(height: 3),
-                                          Text(step.tip!, style: TextStyle(
+                                          Text(step.tip!, style: const TextStyle(
                                             fontSize: 13, color: AppTheme.brandGold,
                                             height: 1.5,
                                           )),

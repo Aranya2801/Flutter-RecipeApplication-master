@@ -76,7 +76,8 @@ favourites and history.
 
 ## Running it
 
-Requires Flutter 3.27 or newer.
+Requires Flutter 3.47 or newer. Widgets come from the standalone
+`material_ui` package, which replaced `package:flutter/material.dart`.
 
 ```bash
 git clone https://github.com/Aranya2801/Flutter-RecipeApplication-master.git

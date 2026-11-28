@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_recipe_app/data/models/recipe_model.dart';
 import 'package:flutter_recipe_app/presentation/widgets/common/difficulty_badge.dart';
 import 'package:flutter_recipe_app/presentation/widgets/common/star_rating.dart';
 import 'package:flutter_recipe_app/presentation/widgets/recipe/ingredient_tile.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 // Widgets that load network images need plugins, so these stick to the
 // pure ones.
